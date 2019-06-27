@@ -1,0 +1,5 @@
+## SuccessResult
+
+### Properties
+
+### Implicit operators

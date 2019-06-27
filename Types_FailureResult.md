@@ -1,0 +1,5 @@
+## FailureResult
+
+### Properties
+
+### Implicit operators

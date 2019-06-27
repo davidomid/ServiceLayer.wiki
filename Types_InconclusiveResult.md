@@ -1,0 +1,5 @@
+## InconclusiveResult
+
+### Properties
+
+### Implicit operators
