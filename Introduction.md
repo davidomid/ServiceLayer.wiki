@@ -26,3 +26,6 @@ It alleviates considerable problems which may developers face when writing logic
 - Possible ambiguity between success and failure, like this [insert link here].
 - Requiring knowledge of the internal workings of a concrete implementation of services you're consuming, like this [insert link here].
 
+
+## Supported platforms and frameworks
+[list the supported .NET versions supported]
