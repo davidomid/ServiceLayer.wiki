@@ -13,7 +13,7 @@ Represents a result returned from a service method with return type `TData`. Sim
 
 | Source Type  | Destination Type  | 
 |--------------|-------------------|
-| ResultType   | DataResult\<TData\> | 
 | TData   | DataResult\<TData\> | 
+| ResultType   | DataResult\<TData\> | 
 | FailureResult   | DataResult\<TData\> | 
 | InconclusiveResult   | DataResult\<TData\> | 
