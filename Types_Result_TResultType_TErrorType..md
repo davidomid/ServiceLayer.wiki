@@ -1,10 +1,10 @@
 ## Result\<TResultType, TErrorType\>
-Represents a result returned from a service method. Identical to `Result<TResultType>`, except the `ErrorDetails` property is now of type `TErrorType`. 
+Represents a result returned from a service method with return type `void`. Similar to `Result<TResultType>`, except the `ErrorDetails` property is now of type `TErrorType`. 
 
 ### Properties
 | Name         | Type              | Description                                                                                                       |
 |--------------|-------------------|-------------------------------------------------------------------------------------------------------------------|
-| ResultType   | TResultType (Enum) | Represents the state of the result. |
+| ResultType   | TResultType | Represents the state of the result. |
 | ErrorDetails | TErrorType            | Represents any error information associated with the result.                                                      |
 | IsSuccessful | boolean           | Returns true if ResultType is convertible to ResultType.Success.                                   |
 
@@ -14,7 +14,7 @@ Represents a result returned from a service method. Identical to `Result<TResult
 |--------------|-------------------|
 | TResultType   | Result\<TResultType, TErrorType\> | 
 | TErrorType   | Result\<TResultType, TErrorType\> | 
-| Result\<TResultType, TErrorType\>   | DataResult<TData, TResultType, TErrorType> | 
 | SuccessResult   | Result\<TResultType, TErrorType\> | 
 | FailureResult   | Result\<TResultType, TErrorType\> | 
 | InconclusiveResult   | Result\<TResultType, TErrorType\> | 
+| Result\<TResultType, TErrorType\>   | DataResult<TData, TResultType, TErrorType> | 
