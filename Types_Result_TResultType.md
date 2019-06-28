@@ -12,7 +12,7 @@ Represents a result returned from a service method. Identical to `Result`, excep
 
 | Source Type  | Destination Type  | 
 |--------------|-------------------|
-| ResultType   | Result\<TResultType\> | 
+| TResultType   | Result\<TResultType\> | 
 | Result\<TResultType\> | DataResult\<TData, TResultType\> | 
 | SuccessResult   | Result\<TResultType\> | 
 | FailureResult   | Result\<TResultType\> | 
