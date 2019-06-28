@@ -9,3 +9,7 @@ Represents a basic result returned from a service method. Contains enough inform
 | IsSuccessful | boolean           | Returns true if the ResultType is Success. This is useful for derived types.                                      |
 
 ### Implicit operators
+
+| Source Type  | Destination Type  | 
+|--------------|-------------------|
+| ResultType   | Result			   | 
