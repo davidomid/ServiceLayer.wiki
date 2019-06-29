@@ -5,5 +5,5 @@ Represents a `Result` where `ResultType` is `Success`.
 
 | Source Type  | Destination Type  | 
 |--------------|-------------------|
-| SuccessResult| Result\<TResultType\> | 
-| SuccessResult| Result\<TResultType, TErrorType\> | 
+| SuccessResult | Result\<TResultType\> | 
+| SuccessResult | Result\<TResultType, TErrorType\> | 
