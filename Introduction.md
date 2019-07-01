@@ -1,3 +1,6 @@
+**This documentation covers ServiceLayer Version 2+. Previous versions are no longer supported.**
+
+
 ## What's ServiceLayer? 
 ServiceLayer is a powerful C# library for developing SOLID services with consistent error handling. 
 
