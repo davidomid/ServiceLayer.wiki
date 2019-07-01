@@ -1,4 +1,4 @@
-## OneToAnyResultTypeConverter
+## OneToAnyResultTypeConverter\<TSourceResultType\>
 
 Inherit this abstract class to create your own result type converter which converts between a specific source type and any destination type.
 

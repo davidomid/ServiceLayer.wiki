@@ -1,11 +1,11 @@
-## OneToOneResultTypeConverter
+## OneToOneResultTypeConverter\<TSourceResultType, TDestinationResultType\>
 
 Inherit this abstract class to create your own result type converter which converts between a specific source type and a specific destination type.
 
 You will need to implement the `Convert` method:
 
 ```csharp
-public abstract TDestinationResultType? Convert(TSourceResultType sourceResultType)
+public abstract TDestinationResultType? Convert(TSourceResultType sourceResultType);
 ```
 
 Given a value of result type `TSourceResultType`, you can return a value of result type `TDestinationResultType` which it can be mapped to.
