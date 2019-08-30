@@ -1,1 +1,2 @@
-- [Home](https://github.com/davidomid/ServiceLayer/wiki/Introduction)
+# Contents
+- [Home](https://github.com/davidomid/ServiceLayer/wiki/Home)
