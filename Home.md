@@ -19,7 +19,6 @@ In a nutshell, the [the service layer design pattern](https://martinfowler.com/e
 - When you have third parties which need an integration point into your system.
 
 ## How can ServiceLayer help me?  
-
 ServiceLayer can dramatically simplify your error handling logic across your services and allow you to write code in a truly SOLID way, without any leaky abstractions.
 
 It alleviates considerable problems which may developers face when writing logic for services and their consumers such as:
@@ -33,4 +32,13 @@ It alleviates considerable problems which may developers face when writing logic
 
 
 ## Supported platforms and frameworks
-[list the supported .NET versions supported]
+ServiceLayer targets .NET Standard 1.0 and .NET Standard 2.0, which makes it compatible with the following platforms and frameworks: 
+
+- .NET Core 1.0+
+- .NET Framework 4.5+
+- Mono 4.6+
+- Xamarin.iOS 10.0+
+- Xamarin.Mac 3.0+
+- Xamarin.Android 7.0+
+- Universal Windows Platform 10.0+
+- Unity 2018.1+
