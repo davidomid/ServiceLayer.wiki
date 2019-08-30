@@ -18,9 +18,9 @@ In a nutshell, the [the service layer design pattern](https://martinfowler.com/e
 - When you have third party libraries that you have limited licenses for.
 - When you have third parties which need an integration point into your system.
 
-## How can the ServiceLayer library help me?  
+## How can ServiceLayer help me?  
 
-This library can dramatically simplify your error handling logic across your services and allow you to write code in a truly SOLID way.
+ServiceLayer can dramatically simplify your error handling logic across your services and allow you to write code in a truly SOLID way, without any leaky abstractions.
 
 It alleviates considerable problems which may developers face when writing logic for services and their consumers such as:
 
