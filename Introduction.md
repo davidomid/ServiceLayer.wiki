@@ -1,3 +1,5 @@
+# This documentation is for ServiceLayer 2.0.0, being released in August 2019
+
 **This documentation covers ServiceLayer Version 2+. Previous versions are no longer supported.**
 
 
