@@ -197,13 +197,15 @@ The API controller still has high [cyclomatic complexity](https://en.wikipedia.o
 The `GetDocumentResult` class and `DocumentStorageResultType` enum are designed for returning results from the `GetDocument` method only. What happens if we create other methods for handling documents? For example, method which list, create, update and delete documents? We may need separate result classes for each method, i.e. `GetDocumentsResult`, `CreateDocumentResult`, `UpdateDocumentResult`, `DeleteDocumentResult`, etc. unless we feel like they can all share the same result class and enum. 
 If you plan on using this approach across all of your services, you may need to create a lot of different types. 
 
-#### Possible ambiguity around success and failure
+#### Possible ambiguity around success, failure and inconclusive results
+As we're no longer throwing exceptions to indicate failure, what now counts as failure? We're now using enum values to represent result types, but how can we easily tell which ones represent success, failure or neither? 
+People who speak English might be able to determine that `DocumentStorageResultType.Successful` is a successful result and something like `DocumentStorageResultType.InvalidAccessToken` is a failure, but sometimes this might not be clear from the naming alone, especially in situations where you might have a lot of different values in your enum, where more than one could indicate success. 
 
 #### General coupling of the hosting layer with the business logic
 The API logic above is a lot better than the exception handling approach, as it's easy to migrate the response logic to a different class. This is because converting from a particular `GetDocumentResult` object to an `ActionResult` object is absolutely trivial. This is evidenced by us moving the logic to a private method within the same controller, with minimal effort. 
 The downside we have right now though is that you would still need to write logic for converting between each particular type of result class and `ActionResult` across your solution. So for example, you would still need some way of converting from a `CreateDocumentResult`, `UpdateDocumentResult` etc. or perhaps converting from a result of a totally different service to an `ActionResult`. This may require writing a lot of different methods for converting between types. 
 
-#### The code is still a little verbose 
+#### The code is a little verbose 
 Regardless of if `GetDocument` is returning a `Document` successfully, an error code or an error code and error message together, we're using the same constructor for creating the `GetDocumentResult` object. This is verbose, especially when we're just returning an error code such as when the document can't be found:
 
 ```csharp
