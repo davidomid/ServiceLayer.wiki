@@ -1,4 +1,4 @@
-## How to install
+## Basic Installation
 
 Install the [NuGet package](https://www.nuget.org/packages/ServiceLayer): 
 
