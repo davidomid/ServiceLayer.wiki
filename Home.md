@@ -1,3 +1,5 @@
+# This documentation is for ServiceLayer 2.0.0, being released in mid-2020
+
 **This documentation covers ServiceLayer Version 2+. Previous versions are no longer supported.**
 
 
@@ -16,19 +18,27 @@ In a nutshell, the [the service layer design pattern](https://martinfowler.com/e
 - When you have third party libraries that you have limited licenses for.
 - When you have third parties which need an integration point into your system.
 
-## How can the ServiceLayer library help me?  
-
-This library can dramatically simplify your error handling logic across your services and allow you to write code in a truly SOLID way.
+## How can ServiceLayer help me?  
+ServiceLayer can dramatically simplify your error handling logic across your services and allow you to write code in a truly SOLID way, without any leaky abstractions or additional complexity.
 
 It alleviates considerable problems which may developers face when writing logic for services and their consumers such as:
 
-- Accidentally coupling your service logic to your hosting logic, like this [insert link here].
-- Having to create lots of custom exception classes, like this [insert link here to example].
 - Implementing a lot of ugly try-catch blocks for handling various exception types, like this [insert link here].
+- Having to create lots of custom exception classes, like this [insert link here to example].
 - Needing to create lot of custom "result" classes which wrap some form of result type, error details and data, like this [insert link here].
+- Accidentally coupling your service logic to your hosting logic, like this [insert link here].
 - Possible ambiguity between success and failure, like this [insert link here].
 - Requiring knowledge of the internal workings of a concrete implementation of services you're consuming, like this [insert link here].
 
 
 ## Supported platforms and frameworks
-[list the supported .NET versions supported]
+ServiceLayer targets .NET Standard 1.0 and .NET Standard 2.0, which makes it compatible with the following platforms and frameworks: 
+
+- .NET Core 1.0+
+- .NET Framework 4.5+
+- Mono 4.6+
+- Xamarin.iOS 10.0+
+- Xamarin.Mac 3.0+
+- Xamarin.Android 7.0+
+- Universal Windows Platform 10.0+
+- Unity 2018.1+
