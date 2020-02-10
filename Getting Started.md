@@ -17,7 +17,7 @@ public class DocumentService : IService
 }
 ```
 
-You are now able to use all of the ServiceLayer features.
+You are now able to use all of the ServiceLayer features to write beautiful service methods.
 
 ### ASP.NET Core integration
 
@@ -54,6 +54,8 @@ Use IO example for showing coupling between business logic and hosting logic, i.
 Use the IO example for showing a system needing required knowledge of different IO exceptions.
 
 Add an example showing Inconclusive results.
+
+Another idea for layout is to first talk about all the ways of writing methods with no return types, then write about all the ways of writing methods with return types.
 
 #### No return type
 [Example here showing how you replace void with Result]
