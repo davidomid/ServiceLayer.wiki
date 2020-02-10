@@ -6,7 +6,7 @@ The default enum representing the status of a result returned from a service met
 |--------------|-------------------|
 |	Success	   | Indicates that the result is a success. |
 |	Failure	   | Indicates that the result is a failure. |
-|	Inconclusive | Indicates that the rest is neither a success or a failure. **This is the default value.**				   |
+|	Inconclusive | Indicates that the result is neither a success or a failure. **This is the default value.**				   |
 
 ### Implicit operators
 
