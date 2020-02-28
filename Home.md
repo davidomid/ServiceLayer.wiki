@@ -4,7 +4,7 @@
 
 
 ## What's ServiceLayer? 
-ServiceLayer is a powerful C# library for developing SOLID services with consistent responses and error handling. 
+ServiceLayer is a powerful C# library for developing SOLID services with consistent error handling. 
 
 When implementing a [service-oriented architecture (SOA)](https://en.wikipedia.org/wiki/Service-oriented_architecture), one of the goals is to create an application boundary with a layer of "services" which have a discrete set of operations and possible responses. This is to be treated as a black box by consumers, with clear separation from the hosting logic of your application. This is described by some people as the [the service layer design pattern](https://martinfowler.com/eaaCatalog/serviceLayer.html). 
 
