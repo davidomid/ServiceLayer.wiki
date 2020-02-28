@@ -1,5 +1,7 @@
 ServiceLayer provides some powerful types which make developing service methods incredibly easy.
 
+Please read the guides in this wiki to learn how to use these types effectively. 
+
 ## Services and results
 
 ### IService
