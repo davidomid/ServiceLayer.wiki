@@ -2,22 +2,13 @@ ServiceLayer provides some powerful types which make developing service methods 
 
 Each type contains useful properties for checking the status, return type and errors returned from a service method. These types also have useful implicit conversions between each other, minimising boilerplate code when converting between types.
 
-- [**ResultType**](#resulttype)
-- [**Result**](#result)
-- [**Result\<TResultType\>**](#resulttresulttype)
-- [**Result\<TResultType, TErrorType\>**](#resulttresulttype-terrortype)
-- [**DataResult\<TData\>**](#dataresulttdata)
-- [**DataResult\<TData, TResultType\>**](#dataresulttdata-tresulttype)
-- [**DataResult\<TData, TResultType, TErrorType\>**](#dataresulttdata-tresulttype-terrortype)
-- [**SuccessResult**](#successresult)
-- [**SuccessResult\<TData\>**](#successresulttdata)
-- [**FailureResult**](#failureresult)
-- [**FailureResult\<TErrorType\>**](#failureresultterrortype)
-- [**InconclusiveResult**](#inconclusiveresult)
+## Services
 
------
+### IService
 
-## Service Results
+This is a simple interface which can be used to mark a class as being a *service*.
+
+At the moment this interface just provides access to some useful extension methods which reduce the amount of boilerplate code required for returning different service results from any methods.
 
 ### ResultType
 The default enum representing the status of a result returned from a service method.
@@ -299,3 +290,148 @@ Converting from another result type will return the value annotated with this at
 
 -----
 
+## Plugins
+
+### Plugin
+
+Inherit this abstract class to create your own ServiceLayer plugin.
+
+Plugins are the backbone of ServiceLayer's extensibility. They allow you to specify mappings between different result types, using converters.
+Plugins are also capable of installing and uninstalling other plugins.
+
+#### Properties
+| Name         | Type              | Description                                                                                                       |
+|--------------|-------------------|-------------------------------------------------------------------------------------------------------------------|
+| Name         | string            | **Required.** The name of your plugin. This is used when installing the plugin, to determine if a plugin with the same name is already installed. If one is found, it's automatically uninstalled before installing the new plugin.   |
+| Context      | IPluginContext    | This is a static reference shared between all plugins. It allows you to get or set the installed plugins and result type converters. |
+
+#### Methods
+| Name         | Description                                                                                                       |
+|--------------|-------------------------------------------------------------------------------------------------------------------|
+| Install      | **Required.** This method contains all of your plugin's installation logic. This method is executed automatically after calling `ServiceLayerConfig.Plugins.Install` and passing an instance of your plugin. |
+| Uninstall    | An optional method you can implement, in case your plugin requires any uninstallation logic. |
+
+-----
+
+### IPluginContext
+
+This interface provides access to instances of `IPluginCollection` and `IResultTypeConverterCollection`. An instance of this interface is available via the `PluginContext` property of the `Plugin` class.
+
+This allows you to retrieve and manipulate the plugins and result type converters which are installed by ServiceLayer, from within the installation and uninstallation logic of your custom plugins.
+
+#### Properties
+| Name         | Type              | 
+|--------------|-------------------|
+| ResultTypeConverters   | IResultTypeConverterCollection                      |
+| Plugins   | IPluginCollection |
+
+-----
+
+### IPluginCollection
+
+This interface provides access to a list of ServiceLayer plugins which are already installed. It also provides methods for installing and uninstalling any other plugins.
+
+A static instance of this collection is available to you via the `ServiceLayerConfig` class. You can also access it directly from a `Plugin` instance, via the `IPluginContext` property.
+
+
+#### Properties
+| Name         | Type              | Description                                                                                                       |
+|--------------|-------------------|-------------------------------------------------------------------------------------------------------------------|
+| Installed    | IReadOnlyCollection\<Plugin\> | A collection of plugins which are already installed.
+
+#### Methods
+
+You can install plugins using the `Install` method:
+```csharp
+void Install(Plugin plugin);
+```
+
+You can uninstall plugins using the `Uninstall method`:
+```csharp
+void Uninstall(Plugin plugin);
+```
+
+-----
+
+### ServiceLayerConfig
+
+Use this class to set the global ServiceLayer configuration for your application. This is currently only used for accessing and modifying the globally installed plugins.
+
+#### Properties
+| Name         | Type              | Description                                                                                                       |
+|--------------|-------------------|-------------------------------------------------------------------------------------------------------------------|
+| Plugins      | IPluginCollection | Contains a collection of plugins which are currently installed and provides the ability to install or uninstall plugins. |
+
+-----
+
+## Converters
+
+### OneToOneResultTypeConverter\<TSourceResultType, TDestinationResultType\>
+
+Inherit this abstract class to create your own result type converter which converts between a specific source type and a specific destination type.
+
+You will need to implement the `Convert` method:
+
+```csharp
+public abstract TDestinationResultType? Convert(TSourceResultType sourceResultType);
+```
+
+Given a value of result type `TSourceResultType`, you can return a value of result type `TDestinationResultType` which it can be mapped to.
+
+If no direct conversion to the destination result type is possible, you can return `null`. ServiceLayer will then automatically fallback to the next valid converter.
+
+If you want to prevent ServiceLayer from falling back to the next converter, you can throw an `Exception`.
+
+----- 
+
+### OneToAnyResultTypeConverter\<TSourceResultType\>
+
+Inherit this abstract class to create your own result type converter which converts between a specific source type and any destination type.
+
+You will need to implement the `Convert` method:
+
+```csharp
+public abstract TDestinationResultType? Convert<TDestinationResultType>(TSourceResultType sourceResultType) where TDestinationResultType : struct, Enum;
+```
+
+Given a value of result type `TSourceResultType`, you can return a value of result type `TDestinationResultType` which it can be mapped to.
+
+If no direct conversion to the destination result type is possible, you can return `null`. ServiceLayer will then automatically fallback to the next valid converter.
+
+If you want to prevent ServiceLayer from falling back to the next converter, you can throw an `Exception`.
+
+-----
+
+### AnyToOneResultTypeConverter\<TDestinationResultType\>
+
+Inherit this abstract class to create your own result type converter which converts between any source type and a specific destination type.
+
+You will need to implement the `Convert` method:
+
+```csharp
+public abstract TDestinationResultType? Convert(Enum sourceResultType);
+```
+
+Given a result type, you can return a value of result type `TDestinationResultType` which it can be mapped to.
+
+If no direct conversion to the destination result type is possible, you can return `null`. ServiceLayer will then automatically fallback to the next valid converter.
+
+If you want to prevent ServiceLayer from falling back to the next converter, you can throw an `Exception`.
+
+-----
+
+### AnyToAnyResultTypeConverter
+
+Inherit this abstract class to create your own result type converter which converts between any source type and any destination type.
+
+You will need to implement the `Convert` method:
+
+```csharp
+public abstract Enum Convert(Enum sourceResultType, Type destinationEnumType);
+```
+
+Given a result type and a destination type, you can return a value of the given destination type which it can be mapped to.
+
+If no direct conversion to the destination result type is possible, you can return `null`. ServiceLayer will then automatically fallback to the next valid converter.
+
+If you want to prevent ServiceLayer from falling back to the next converter, you can throw an `Exception`.
