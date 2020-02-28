@@ -1,7 +1,3 @@
-ServiceLayer provides some powerful types which make developing service methods incredibly easy.
-
-Each type contains useful properties for checking the status, return type and errors returned from a service method. These types also have useful implicit conversions between each other, minimising boilerplate code when converting between types.
-
 ## Services
 
 ### IService
@@ -9,6 +5,8 @@ Each type contains useful properties for checking the status, return type and er
 This is a simple interface which can be used to mark a class as being a *service*.
 
 At the moment this interface just provides access to some useful extension methods which reduce the amount of boilerplate code required for returning different service results from any methods.
+
+-----
 
 ### ResultType
 The default enum representing the status of a result returned from a service method.
