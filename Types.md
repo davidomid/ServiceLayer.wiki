@@ -2,17 +2,17 @@ ServiceLayer provides some powerful types which make developing service methods 
 
 Each type contains useful properties for checking the status, return type and errors returned from a service method. These types also have useful implicit conversions between each other, minimising boilerplate code when converting between types.
 
-- **Result**
-- **Result\<TResultType\>**
-- **Result\<TResultType, TErrorType\>**
-- **DataResult\<TData\>**
-- **DataResult\<TData, TResultType\>**
-- **DataResult\<TData, TResultType, TErrorType\>**
-- **SuccessResult**
-- **SuccessResult\<TData\>**
-- **FailureResult**
-- **FailureResult\<TErrorType\>**
-- **InconclusiveResult**
+- [**Result**](#result)
+- [**Result\<TResultType\>**](##resulttresulttype)
+- [**Result\<TResultType, TErrorType\>**](#resulttresulttypeterrortype)
+- [**DataResult\<TData\>**](#dataresulttdata)
+- [**DataResult\<TData, TResultType\>**](#dataresulttdatatresulttype)
+- [**DataResult\<TData, TResultType, TErrorType\>**](#dataresulttdatatresulttypeterrortype)
+- [**SuccessResult**](#successresult)
+- [**SuccessResult\<TData\>**](#successresulttdata)
+- [**FailureResult**](#failureresult)
+- [**FailureResult\<TErrorType\>**](#failureresultterrortype)
+- [**InconclusiveResult**](#inconclusiveresult)
 
 -----
 
