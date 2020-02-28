@@ -7,7 +7,7 @@
   - [Basic Installation](https://github.com/davidomid/ServiceLayer/wiki/Getting-Started#basic-installation) 
   - [ASP.NET Core Installation](https://github.com/davidomid/ServiceLayer/wiki/Getting-Started#aspnet-core-integration)
 - [Types](https://github.com/davidomid/ServiceLayer/wiki/Types)
-  - [Services](https://github.com/davidomid/ServiceLayer/wiki/Types#services)
+  - [Services and results](https://github.com/davidomid/ServiceLayer/wiki/Types#servicesandresults)
   - [Attributes](https://github.com/davidomid/ServiceLayer/wiki/Types#attributes)
   - [Plugins](https://github.com/davidomid/ServiceLayer/wiki/Types#plugins)
   - [Converters](https://github.com/davidomid/ServiceLayer/wiki/Types#converters)

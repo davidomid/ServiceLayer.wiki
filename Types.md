@@ -1,4 +1,6 @@
-## Services
+ServiceLayer provides some powerful types which make developing service methods incredibly easy.
+
+## Services and results
 
 ### IService
 
