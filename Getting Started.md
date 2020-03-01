@@ -21,3 +21,4 @@ You are now able to use all of the ServiceLayer features to write beautiful serv
 
 ### ASP.NET Core integration
 
+For ASP.NET Core projects, please see the separate [installation guide](https://github.com/davidomid/ServiceLayer/wiki/ASP.NET-Core-Integration#Installation).
