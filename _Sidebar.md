@@ -8,7 +8,7 @@
   - [ASP.NET Core Installation](https://github.com/davidomid/ServiceLayer/wiki/Getting-Started#aspnet-core-integration)
 - [Extensibility](https://github.com/davidomid/ServiceLayer/wiki/Extensibility)
   - [Writing custom plugins](https://github.com/davidomid/ServiceLayer/wiki/Extensibility#writingcustomplugins)  
-    [Writing custom result type converters](https://github.com/davidomid/ServiceLayer/wiki/Extensibility#writingcustomresulttypeconverters)  
+  - [Writing custom result type converters](https://github.com/davidomid/ServiceLayer/wiki/Extensibility#writingcustomresulttypeconverters)  
 - [Types](https://github.com/davidomid/ServiceLayer/wiki/Types)
   - [Services and results](https://github.com/davidomid/ServiceLayer/wiki/Types#servicesandresults)
   - [Attributes](https://github.com/davidomid/ServiceLayer/wiki/Types#attributes)
