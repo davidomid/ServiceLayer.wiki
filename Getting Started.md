@@ -29,7 +29,19 @@ To use these features, install the [NuGet package](https://www.nuget.org/package
 Install-Package ServiceLayer.Core
 ```
 
-Add a using statement to the top of your ```Controller``` classes: 
+You then need to make sure you install the `AspNetCorePlugin` plugin.
+This plugin installs the result type converters necessary for converting between result types and HTTP status codes automatically. 
+The best place to install this is in your application startup, such as in the `ConfigureServices` method:
+
+```csharp
+public void ConfigureServices(IServiceCollection services)
+{
+    // Your other service configuration here
+    ServiceLayerConfig.Plugins.Install(new AspNetCorePlugin());
+}
+```
+
+Now add `using` statements to the top of your ```Controller``` classes: 
 
 ```csharp
 using ServiceLayer.Core;
