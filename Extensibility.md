@@ -1,14 +1,11 @@
 ## Writing custom plugins
-ServiceLayer can be extended by subclassing the [Plugin class](https://github.com/davidomid/ServiceLayer/wiki/Types#plugin). You can then write your own custom installation and optional uninstallation logic for your plugin.
+ServiceLayer can be extended by subclassing the [Plugin class](https://github.com/davidomid/ServiceLayer/wiki/Types#plugin). You can then write your own custom installation and uninstallation logic for your plugin, by implementing the `Install` and `Uninstall` methods.
 
 Plugin classes have access to the `Context` property, which is of type [IPluginContext](https://github.com/davidomid/ServiceLayer/wiki/Types#iplugincontext). 
-This allows you to retrieve and manipulate the plugins and result type converters which are installed by ServiceLayer, from within the installation and uninstallation logic of your custom plugins.
-
+This allows you to retrieve and manipulate the plugins and result type converters which are installed by ServiceLayer, from within the `Install` and `Uninstall` methods of your plugin.
 ### Example code
 
 An example of a plugin is the [AspNetCorePlugin class](https://github.com/davidomid/ServiceLayer/blob/master/ServiceLayer.Core/AspNetCorePlugin.cs) which is included in ServiceLayer.Core and provides support for easily integrating ServiceLayer with ASP.NET Core applications. 
-
-<script src="http://gist-it.appspot.com/https://github.com/davidomid/ServiceLayer/blob/master/ServiceLayer.Core/AspNetCorePlugin.cs"></script>
 
 ## Writing custom result type converters
 A lot of the work ServiceLayer does revolves around result type converters. These essentially dictate how conversions should be done from result types to other result types. 

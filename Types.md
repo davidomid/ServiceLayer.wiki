@@ -311,7 +311,7 @@ Plugins are also capable of installing and uninstalling other plugins.
 | Name         | Description                                                                                                       |
 |--------------|-------------------------------------------------------------------------------------------------------------------|
 | Install      | **Required.** This method contains all of your plugin's installation logic. This method is executed automatically after calling `ServiceLayerConfig.Plugins.Install` and passing an instance of your plugin. |
-| Uninstall    | An optional method you can implement, in case your plugin requires any uninstallation logic. |
+| Uninstall    | **Required.** This method contains all of your plugin's uninstallation logic. This method is executed automatically after calling `ServiceLayerConfig.Plugins.Uninstall` and passing an instance of your plugin. |
 
 -----
 
