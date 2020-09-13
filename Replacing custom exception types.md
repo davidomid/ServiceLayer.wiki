@@ -1,5 +1,3 @@
-## Replacing custom exception types
-
 Consider the following `GetDocument` service method and API action which calls it, before and after using ServiceLayer. 
 
 ### Before
