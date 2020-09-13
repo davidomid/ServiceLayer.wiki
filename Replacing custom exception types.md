@@ -108,3 +108,5 @@ public ActionResult<Document> Get(string documentPath, string accessToken)
     return _documentStorageService.GetDocument(documentPath, accessToken).ToActionResult();
 }
 ```
+
+**Please note that writing an API action in way requires ASP.NET Core integration to be setup and a custom result type converter to be installed.**
