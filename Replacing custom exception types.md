@@ -69,23 +69,19 @@ public DataResult<Document, DocumentStorageResultType, string> GetDocument(strin
 {
     if (documentPath == null)
     {
-        return "Document path is required.";
+        return this.Result(DocumentStorageResultType.ValidationError, "Document path is required.");
     }
 
     if (accessToken == null)
     {
-        return "Access token is required.";
+        return this.Result(DocumentStorageResultType.ValidationError, "Access token is required.");
     }
 
     if (!_authService.IsAccessTokenValid())
     {
         return DocumentStorageResultType.InvalidAccessToken;
     }
-
-    if (!File.Exists(documentPath))
-    {
-        return DocumentStorageResultType.FileNotFound;
-    }
+    if (!File.Exists(documentPath)) {return DocumentStorageResultType.FileNotFound;}
     try
     {
         string json = File.ReadAllText(documentPath);
@@ -109,4 +105,4 @@ public ActionResult<Document> Get(string documentPath, string accessToken)
 }
 ```
 
-**Please note that writing an API action in way requires ASP.NET Core integration to be setup and a custom result type converter to be installed.**
+**Please note that writing an API action in this way requires ASP.NET Core integration to be set up and a custom result type converter to be installed.**
