@@ -15,5 +15,3 @@
   - [Result type converters](https://github.com/davidomid/ServiceLayer/wiki/Types#resulttypeconverters)
 - [ASP.NET Core Integration](https://github.com/davidomid/ServiceLayer/wiki/ASP.NET-Core-Integration)
   - [Installation](https://github.com/davidomid/ServiceLayer/wiki/ASP.NET-Core-Integration#Installation) 
-- Examples
-  - [Replacing custom exception types](https://github.com/davidomid/ServiceLayer/wiki/Replacing-custom-exception-types) 
