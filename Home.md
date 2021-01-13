@@ -1,4 +1,4 @@
-# This documentation is for ServiceLayer 2.0.0, being released in mid-2020
+# This documentation is for ServiceLayer 2.0.0, being released in 2021
 
 **This documentation covers ServiceLayer Version 2+. Previous versions are no longer supported.**
 
@@ -15,12 +15,12 @@ ServiceLayer can dramatically simplify your response and error handling logic ac
 
 It alleviates considerable problems which may developers face when writing logic for services and their consumers such as:
 
-- Accidentally coupling your business logic to your hosting logic, like this [insert link here].
-- Implementing a lot of ugly try-catch blocks for handling various exception types, like this [insert link here].
-- Having to create lots of custom exception classes, like this [insert link here to example].
-- Needing to create lot of custom "result" classes which wrap some form of result type, error details and data, like this [insert link here].
-- Possible ambiguity between success and failure, like this [insert link here].
-- Requiring knowledge of the internal workings of a concrete implementation of services you're consuming, like this [insert link here].
+- Accidentally coupling your business logic to your hosting logic
+- Implementing a lot of ugly try-catch blocks for handling various exception types
+- Having to create lots of custom exception classes
+- Needing to create lot of custom "result" classes which wrap some form of result type, error details and data
+- Possible ambiguity between success and failure
+- Requiring knowledge of the internal workings of a concrete implementation of services you're consuming
 
 ## Supported platforms and frameworks
 ServiceLayer targets .NET Standard 1.0 and .NET Standard 2.0, which makes it compatible with the following platforms and frameworks: 
