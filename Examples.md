@@ -38,7 +38,7 @@ That approach looks like this:
      if (documentPath == null) throw new ValidationException("Document path is required.");
      if (accessToken == null) throw new ValidationException("Access token is required.");
 
-     if (!_authService.IsAccessTokenValid()) throw new InvalidAccessTokenException();
+     if (!_authService.IsAccessTokenValid(accessToken)) throw new InvalidAccessTokenException();
 
      if (!File.Exists(documentPath)) return null;
 
@@ -144,7 +144,7 @@ public GetDocumentResult GetDocument(string documentPath, string accessToken)
 {
     if (documentPath == null) return new GetDocumentResult(DocumentStorageResultType.ValidationError, null, "Document path is required.");
     if (accessToken == null) return new GetDocumentResult(DocumentStorageResultType.ValidationError, null, "Access token is required.");
-    if (!_authService.IsAccessTokenValid()) return new GetDocumentResult(DocumentStorageResultType.InvalidAccessToken);
+    if (!_authService.IsAccessTokenValid(accessToken)) return new GetDocumentResult(DocumentStorageResultType.InvalidAccessToken);
     if (!File.Exists(documentPath)) return new GetDocumentResult(DocumentStorageResultType.FileNotFound);
     try
     {
@@ -235,7 +235,7 @@ public DataResult<Document, DocumentStorageResultType, string> GetDocument(strin
 {
     if (documentPath == null) return this.Result(DocumentStorageResultType.ValidationError, "Document path is required.");
     if (accessToken == null) return this.Result(DocumentStorageResultType.ValidationError, "Access token is required.");
-    if (!_authService.IsAccessTokenValid()) return DocumentStorageResultType.InvalidAccessToken;
+    if (!_authService.IsAccessTokenValid(accessToken)) return DocumentStorageResultType.InvalidAccessToken;
     if (!File.Exists(documentPath)) return DocumentStorageResultType.FileNotFound;
     try
     {

@@ -15,7 +15,7 @@ public Document GetDocument(string documentPath, string accessToken)
         throw new ValidationException("Access token is required.");
     }
 
-    if (!_authService.IsAccessTokenValid())
+    if (!_authService.IsAccessTokenValid(accessToken))
     {
         throw new InvalidAccessTokenException();
     }
@@ -77,7 +77,7 @@ public DataResult<Document, DocumentStorageResultType, string> GetDocument(strin
         return this.Result(DocumentStorageResultType.ValidationError, "Access token is required.");
     }
 
-    if (!_authService.IsAccessTokenValid())
+    if (!_authService.IsAccessTokenValid(accessToken))
     {
         return DocumentStorageResultType.InvalidAccessToken;
     }
