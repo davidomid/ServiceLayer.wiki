@@ -6,7 +6,7 @@ Install the [NuGet package](https://www.nuget.org/packages/ServiceLayer):
 Install-Package ServiceLayer
 ```
 
-Add a `using` statement and the `IService` interface to your "service" classes, which will be sh
+Add a `using` statement and the `IService` interface to your "service" classes.
 For example, here's a service class called `ExampleService`:
 
 ```csharp
