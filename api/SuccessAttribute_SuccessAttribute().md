@@ -1,7 +1,7 @@
-#### [ServiceLayer](API-Reference.md 'API-Reference')
-### [ServiceLayer](ServiceLayer.md 'ServiceLayer').[SuccessAttribute](SuccessAttribute.md 'ServiceLayer.SuccessAttribute')
+#### [ServiceLayer](API-Reference 'API-Reference')
+### [ServiceLayer](ServiceLayer 'ServiceLayer').[SuccessAttribute](SuccessAttribute 'ServiceLayer.SuccessAttribute')
 ## SuccessAttribute.SuccessAttribute() Constructor
-Initializes a new instance of the [SuccessAttribute](SuccessAttribute.md 'ServiceLayer.SuccessAttribute') class  
+Initializes a new instance of the [SuccessAttribute](SuccessAttribute 'ServiceLayer.SuccessAttribute') class  
 ```csharp
 public SuccessAttribute();
 ```

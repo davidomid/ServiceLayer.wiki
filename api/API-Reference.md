@@ -1,5 +1,5 @@
-#### [ServiceLayer](API-Reference.md 'API-Reference')
+#### [ServiceLayer](API-Reference 'API-Reference')
 
 | Namespaces | |
 | :--- | :--- |
-| [ServiceLayer](ServiceLayer.md 'ServiceLayer') |  |
+| [ServiceLayer](ServiceLayer 'ServiceLayer') |  |

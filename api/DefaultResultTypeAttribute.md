@@ -1,5 +1,5 @@
-#### [ServiceLayer](API-Reference.md 'API-Reference')
-### [ServiceLayer](ServiceLayer.md 'ServiceLayer')
+#### [ServiceLayer](API-Reference 'API-Reference')
+### [ServiceLayer](ServiceLayer 'ServiceLayer')
 ## DefaultResultTypeAttribute Class
 The default result type attribute class.
 

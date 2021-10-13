@@ -1,5 +1,5 @@
-#### [ServiceLayer](API-Reference.md 'API-Reference')
-### [ServiceLayer](ServiceLayer.md 'ServiceLayer').[ResultTypeAttribute](ResultTypeAttribute.md 'ServiceLayer.ResultTypeAttribute')
+#### [ServiceLayer](API-Reference 'API-Reference')
+### [ServiceLayer](ServiceLayer 'ServiceLayer').[ResultTypeAttribute](ResultTypeAttribute 'ServiceLayer.ResultTypeAttribute')
 ## ResultTypeAttribute.IsDefault Property
 If set to true, a value of the given ResultType will be converted to the annotated enum value by default.
 
