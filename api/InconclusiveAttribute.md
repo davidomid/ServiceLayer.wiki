@@ -1,5 +1,5 @@
 #### [ServiceLayer](API-Reference 'API-Reference')
-### [ServiceLayer](ServiceLayer 'ServiceLayer')
+### [ServiceLayer](API-Reference#ServiceLayer 'ServiceLayer')
 ## InconclusiveAttribute Class
 This attribute maps the source enum value to the [ServiceLayer.ResultType.Inconclusive](https://docs.microsoft.com/en-us/dotnet/api/ServiceLayer.ResultType.Inconclusive 'ServiceLayer.ResultType.Inconclusive') result type.
 

@@ -1,5 +1,5 @@
 #### [ServiceLayer](API-Reference 'API-Reference')
-### [ServiceLayer](ServiceLayer 'ServiceLayer')
+### [ServiceLayer](API-Reference#ServiceLayer 'ServiceLayer')
 ## ResultTypeAttribute Class
 This attribute is used for annotating a source enum value and providing a destination value which it can be mapped to.
 

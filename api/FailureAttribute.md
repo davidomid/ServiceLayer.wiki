@@ -1,5 +1,5 @@
 #### [ServiceLayer](API-Reference 'API-Reference')
-### [ServiceLayer](ServiceLayer 'ServiceLayer')
+### [ServiceLayer](API-Reference#ServiceLayer 'ServiceLayer')
 ## FailureAttribute Class
 This attribute maps the source enum value to the [ServiceLayer.ResultType.Failure](https://docs.microsoft.com/en-us/dotnet/api/ServiceLayer.ResultType.Failure 'ServiceLayer.ResultType.Failure') result type.
 

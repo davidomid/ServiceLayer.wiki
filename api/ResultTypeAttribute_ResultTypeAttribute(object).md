@@ -1,5 +1,5 @@
 #### [ServiceLayer](API-Reference 'API-Reference')
-### [ServiceLayer](ServiceLayer 'ServiceLayer').[ResultTypeAttribute](ResultTypeAttribute 'ServiceLayer.ResultTypeAttribute')
+### [ServiceLayer](API-Reference#ServiceLayer 'ServiceLayer').[ResultTypeAttribute](ResultTypeAttribute 'ServiceLayer.ResultTypeAttribute')
 ## ResultTypeAttribute.ResultTypeAttribute(object) Constructor
 Initializes a new instance of the [ResultTypeAttribute](ResultTypeAttribute 'ServiceLayer.ResultTypeAttribute') class  
 ```csharp
