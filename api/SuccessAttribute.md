@@ -1,7 +1,7 @@
 #### [ServiceLayer](API-Reference 'API-Reference')
 ### [ServiceLayer](API-Reference#ServiceLayer 'ServiceLayer')
 ## SuccessAttribute Class
-This attribute maps the source enum value to the [ServiceLayer.ResultType.Success](https://docs.microsoft.com/en-us/dotnet/api/ServiceLayer.ResultType.Success 'ServiceLayer.ResultType.Success') result type.
+This attribute maps the source enum value to the [Success](ResultType#ServiceLayer_ResultType_Success 'ServiceLayer.ResultType.Success') result type.
 
 
 
